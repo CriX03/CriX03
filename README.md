@@ -5,7 +5,7 @@
 
 ## <picture><img src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 50px></picture> About me
 <picture> <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width = 250px></picture>
-I am a computer engineering student and a SENA apprentice, passionate about software development, technology, and problem-solving through digital solutions. My interests include:
+I am a computer engineering and a SENA apprentice, passionate about software development, technology, and problem-solving through digital solutions. My interests include:
 - ⚡ **full stack development** 
 - 📊 **Data analysis**
 - 🔁 **process automation** 
